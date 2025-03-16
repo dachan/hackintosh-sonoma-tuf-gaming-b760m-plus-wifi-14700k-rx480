@@ -1,0 +1,1 @@
+# tuf-gaming-b760m-plus-wifi-14700k-rx480-hackintosh
