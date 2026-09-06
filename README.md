@@ -1,3 +1,8 @@
-# Opencore EFI setup for TUF Gaming B760M Plus Wifi with 14700K andd RX480
+# OpenCore EFI - TUF Gaming B760M-Plus WiFi + i7-14700K + RX 480
 
-Based off of the build from [cuihairu](https://github.com/cuihairu/TUF-GAMING-B760M-PLUS-WIFI-i714700KF-RX6950XT-Hackintosh).
+Personal Hackintosh EFI for this desktop build. Working tree under Release/EFI (and Debug/EFI):
+
+Based on cuihairu B760M / 14700KF build:
+https://github.com/cuihairu/TUF-GAMING-B760M-PLUS-WIFI-i714700KF-RX6950XT-Hackintosh
+
+Adapted for an RX 480.
